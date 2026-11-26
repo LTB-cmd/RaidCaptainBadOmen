@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "raidcaptain_badomen",
+  "version": "${version}",
+  "name": "Raid Captain Bad Omen",
+  "description": "Grants Bad Omen to the player who kills a raid captain during an active raid.",
+  "authors": ["LTB-cmd"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.ltb.raidcaptainbadomen.RaidCaptainBadOmenMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
